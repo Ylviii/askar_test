@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>АСКАР</title>
+    <link rel="icon" href="img/logo.svg">
+    <link rel="stylesheet" href="style/normalize.css">
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-top">
+            <div class="container header-container">
+                <div class="header-logo">
+                    <!-- <img src="img/Logo.JPG" alt="Логотип компании"> -->
+                    <p>ООО "АСКАР"</p>
+                </div>
+                <div class="header-links">
+                    <span class="header-link__adress">
+                        Ярославская обл., рп Ишня, ул.Ошская, д. 4 
+                    </span>
+                    <span class="header-link__time">
+                        График работы: Круглосуточно
+                    </span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="top-banner">
+            <div class="container">
+                <!-- Верхняя панель с логотипом и мобильным меню -->
+                <div class="top-banner__up">
+                    <div class="banner-up__title">
+                        <img src="img/logo.svg" alt="Логотип ООО АСКАР" class="banner-up__img">
+                        <span>ООО "АСКАР"</span>
+                    </div>
+
+                    <!-- Гамбургер-меню для мобильных -->
+                    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+                    <label for="menu-toggle" class="menu-icon">
+                        <span></span><span></span><span></span>
+                    </label>
+
+                    <nav class="banner-up__nav">
+                        <ul class="banner-list list-reset">
+                            <li class="nav-item"><a href="#about">О НАС</a></li>
+                            <li class="nav-item"><a href="#technic">ТЕХНИКА</a></li>
+                            <li class="nav-item"><a href="#advantages">ПРЕИМУЩЕСТВА</a></li>
+                            <li class="nav-item"><a href="#services">УСЛУГИ</a></li>
+                            <li class="nav-item"><a href="#contacts">КОНТАКТЫ</a></li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <!-- Баннер с текстом и картинкой -->
+                <div class="header-background">
+                    <div class="header-descr">
+                        <h1 class="header-title">УСЛУГИ ПЕРЕВОЗКИ <br> ИНЕРТНЫХ ГРУЗОВ</h1>
+                        <p>ПЕРЕВОЗКА ГРУЗОВ ПО ЯРОСЛАВСКОЙ ОБЛАСТИ И ЗА ЕЕ ПРЕДЕЛАМИ</p>
+                    </div>
+                    <div class="header-img">
+                        <img class="header-img__zoom" 
+                            src="img/header-no-bg-preview (carve.photos).png" 
+                            alt="Самосвал"
+                            onerror="this.onerror=null; this.src='https://cdn.pixabay.com/photo/2017/07/05/15/41/dump-truck-2475095_1280.png';">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="container about-container">
+                <div class="about-left">
+                    <h2>О НАС</h2>
+                    <p class="about-left__descr">
+                        <strong>ООО «АСКАР» — надежный партнер в сфере перевозок инертных грузов</strong>. Мы предоставляем услуги транспортировки песка, щебня, грунта и других материалов.
+                    </p>
+                    <p class="about-left__descr">
+                       Все автомобили регулярно проходят техническое обслуживание, а наши водители обладают большим опытом работы в
+                        сфере грузоперевозок.
+                    </p>
+                    <p class="about-left__descr">
+                        Мы осуществляем перевозки инертных материалов для строительных компаний, дорожных служб и частных клиентов. Благодаря
+                        четко выстроенной логистике и профессиональному подходу мы всегда соблюдаем сроки и обеспечиваем высокое качество услуг.
+                    </p>
+                    <p class="about-left__descr">ООО «АСКАР» предлагает конкурентные цены и гибкие условия сотрудничества. Мы учитываем индивидуальные требования
+                    заказчиков и подбираем оптимальные маршруты для минимизации затрат и ускорения доставки.</p>
+                    <p class="about-left__descr">Если вам нужны надежные грузоперевозки инертных материалов, обращайтесь в ООО «АСКАР». Мы готовы к долгосрочному
+                    сотрудничеству и гарантируем надежность, качество и оперативность выполнения заказов.</p>
+                </div>
+                <div class="about-right">
+                    <div class="about-raschet">
+                        <img src="img/rashet.svg" alt="">
+                        <p>НАЛИЧНЫЙ И БЕЗНАЛИЧНЫЙ РАСЧЕТ</p>
+                    </div>
+                    <div class="about-raschet">
+                        <img src="img/NDS.svg" alt="">
+                        <p>РАБОТАЕМ С НДС И БЕЗ НДС <br> С ИП, А ТАКЖЕ ООО</p>
+                    </div>
+                    <div class="about-raschet">
+                        <img src="img/kyb.svg" alt="">
+                        <p>РАБОТАЕМ ОТ 15 ТЫСЯЧ КУБОВ</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="technic" id="technic">
+            <div class="container">
+                <h3 class="technic-title">НАША ТЕХНИКА</h3>
+                <ul class="technic-list list-reset">
+                    <li class="technic-item">
+                        <img src="img/30 tonn_processed.jpg" alt="">
+                        <p>Самосвал 30т</p>
+                        <a href="tel:+79969277776">89969277776</a>
+                    </li>
+                    <li class="technic-item">
+                        <img src="img/40tonn.png" alt="">
+                        <p>Самосвал 40т</p>
+                        <a href="tel:+79969277776">89969277776</a>
+                    </li>
+                    <li class="technic-item">
+                        <img src="img/tonar_processed.jpg" alt="">
+                        <p>ТОНАР 45т</p>
+                        <a href="tel:+79969277776">89969277776</a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+
+
+        <section class="advantages" id="advantages">
+            <div class="container advantages-container">
+                <h3 class="advantages-title">НАШИ ПРEИМУЩЕСТВА</h3>
+                <ul class="advantages-list list-reset">
+                    <li class="advantages-item">
+                        <img src="img/driver.svg" alt="">
+                        <p>ПРОФФЕСИОНАЛЬНЫЕ ВОДИТЕЛИ</p>
+                    </li>
+                    <li class="advantages-item">
+                        <img src="img/ruble.svg" alt="">
+                        <p>ГИБКАЯ ЦЕНОВАЯ ПОЛИТИКА</p>
+                    </li>
+                    <li class="advantages-item">
+                        <img src="img/truck.svg" alt="">
+                        <p>СОБСТВЕННАЯ ГРУЗОВАЯ СПЕЦТЕХНИКА</p>
+                    </li>
+                    <li class="advantages-item">
+                        <img src="img/contract.svg" alt="">
+                        <p>ИНДИВИДУАЛЬНЫЙ ПОДХОД</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="services" id="services">
+            <div class="container">
+                <h3 class="services-title">НАШИ УСЛУГИ</h3>
+                <ul class="services-list list-reset">
+                    <li class="services-item">
+                        <img src="img/pesok-karer.jpg" alt="">
+                        <h3>Песок карьерный</h3>
+                        <a href="tel:+79969277776">89969277776</a>
+                    </li>
+                    <li class="services-item">
+                        <img src="img/pesok-reka.jpg" alt="">
+                        <h3>Песок речной</h3>
+                        <a href="tel:+79969277776">89969277776</a>
+                    </li>
+                    <li class="services-item">
+                        <img src="img/pesok-mytiy.jpg" alt="">
+                        <h3>Мытый песок</h3>
+                        <a href="tel:+79969277776">89969277776</a>
+                    </li>
+                    <li class="services-item">
+                        <img src="img/5-20.jpg" alt="">
+                        <h3>Щебень/Гравий 5-20</h3>
+                        <a href="tel:+79969277776">89969277776</a>
+                    </li>
+                    <li class="services-item">
+                        <img src="img/20-40.jpg" alt="">
+                        <h3>Щебень/Гравий 20-40</h3>
+                        <a href="tel:+79969277776">89969277776</a>
+                    </li>
+                    <li class="services-item">
+                        <img src="img/40-70.jpg" alt="">
+                        <h3>Щебень/Гравий 40-70</h3>
+                        <a href="tel:+79969277776">89969277776</a>
+                    </li>
+                    <li class="services-item">
+                        <img src="img/PGS.jpg" alt="">
+                        <h3>ПГС</h3>
+                        <a href="tel:+79969277776">89969277776</a>
+                    </li>
+                    <li class="services-item">
+                        <img src="img/OTSEV.jpg" alt="">
+                        <h3>Отсев</h3>
+                        <a href="tel:+79969277776">89969277776</a>
+                    </li>
+                    <li class="services-item">
+                        <img src="img/beton.jpg" alt="">
+                        <h3>Битый бетон</h3>
+                        <a href="tel:+79969277776">89969277776</a>
+                    </li>
+                    <li class="services-item">
+                        <img src="img/kirpich.jpg" alt="">
+                        <h3>Битый кирпич</h3>
+                        <a href="tel:+79969277776">89969277776</a>
+                    </li>
+                    <li class="services-item">
+                        <img src="img/grunt.jpg" alt="">
+                        <h3>Грунт</h3>
+                        <a href="tel:+79969277776">89969277776</a>
+                    </li>
+                    <li class="services-item">
+                        <img src="img/asfalt.jpg" alt="">
+                        <h3>Асфальт</h3>
+                        <a href="tel:+79969277776">89969277776</a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <section id="contacts" class="contacts">
+            <div class="container">
+                <div class="contacts__left">
+                    <h3>ООО «АСКАР»</h3>
+                    <address>
+                        <p>
+                            <i class="fas fa-phone-alt"></i>
+                            <a href="tel:+79969277776">8 (996) 927-77-76</a>
+                        </p>
+                        <p>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Ярославская обл., рп Ишня, ул.Ошская, д. 4
+                        </p>
+                        <p>
+                            <i class="fas fa-clock"></i>
+                            <span>График работы: Круглосуточно</span>
+                        </p>
+                    </address>
+                </div>
+            </div>
+            <div class="container map-container">
+                <iframe 
+                    src="https://yandex.ru/map-widget/v1/?um=constructor%3Ab912de41c3de0cbc984afd6f4f9ef1a922da5603d2ba6da45890757dafb33488&amp;source=constructor" 
+                    class="map-iframe"
+                    frameborder="0"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+        
+        <div class="copyright">
+            <div class="container">
+                <p>© ООО «АСКАР», 2026</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+</body>
+</html>
